@@ -272,49 +272,131 @@
     <img src="assets/images/house.webp" alt="" class="menu-deco-house menu-deco-house-right" aria-hidden="true">
 
     <div class="container">
-        <div class="japanese-title text-center">おすすめ料理</div>
-        <h2 class="section-title text-center text-dark">Featured Dishes</h2>
+        <div class="japanese-title text-center" data-i18n="home.featured.title.jp">おすすめ前菜</div>
+        <h2 class="section-title text-center text-dark" data-i18n="home.featured.title">Featured Appetizers</h2>
 
         <div class="menu-grid-container">
+            <button type="button" class="carousel-nav-btn carousel-prev" id="menu-carousel-prev" aria-label="Previous appetizer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+
             <!-- The Cards -->
             <div class="menu-cards-row" id="menu-carousel">
 
-                <!-- Card 1 -->
-                <div class="menu-card card-left" data-index="0">
+                <!-- Appetizer 1 -->
+                <div class="menu-card card-center" data-index="0">
                     <div class="menu-card-inner">
-                        <img src="assets/images/bicolexpress.webp" alt="Bicol Express" class="card-img">
-                        <h5 class="card-title" data-i18n="home.featured.dish1.name">Bicol Express</h5>
-                        <p class="card-desc" data-i18n="home.featured.dish1.desc">Fiery, creamy, and absolutely
-                            addictive — tender pork cooked in rich coconut milk with generous amounts of chilies and
-                            shrimp paste.</p>
+                        <div class="card-meta">
+                            <span class="card-label" data-i18n="home.featured.app1.label">Seafood</span>
+                            <span class="card-price" data-i18n="home.featured.app1.price">¥1,500</span>
+                        </div>
+                        <div class="card-img-wrap">
+                            <img src="assets/images/appetizer1.jpg" alt="Hotate Butter Yaki" class="card-img" loading="lazy">
+                        </div>
+                        <h5 class="card-title" data-i18n="home.featured.app1.name">HOTATE BUTTER YAKI</h5>
+                        <p class="card-desc" data-i18n="home.featured.app1.desc">Tender scallops seared in rich, savory butter and soy glaze, served in the shell with fresh vegetables.</p>
                     </div>
                     <a href="#menu" class="btn-primary card-btn" data-i18n="home.featured.btn">Check Menu</a>
                 </div>
 
-                <!-- Card 2 -->
-                <div class="menu-card card-center" data-index="1">
+                <!-- Appetizer 2 -->
+                <div class="menu-card card-right" data-index="1">
                     <div class="menu-card-inner">
-                        <img src="assets/images/yakisoba.webp" alt="Sushi" class="card-img">
-                        <h5 class="card-title" data-i18n="home.featured.dish2.name">SUSHI</h5>
-                        <p class="card-desc" data-i18n="home.featured.dish2.desc">Fresh, handcrafted sushi rolls
-                            prepared with the finest ingredients.</p>
+                        <div class="card-meta">
+                            <span class="card-label" data-i18n="home.featured.app2.label">Fresh &amp; Light</span>
+                            <span class="card-price" data-i18n="home.featured.app2.price">¥1,000</span>
+                        </div>
+                        <div class="card-img-wrap">
+                            <img src="assets/images/appetizer2.jpg" alt="Morokyu" class="card-img" loading="lazy">
+                        </div>
+                        <h5 class="card-title" data-i18n="home.featured.app2.name">MOROKYU</h5>
+                        <p class="card-desc" data-i18n="home.featured.app2.desc">Crisp chilled Japanese cucumbers and fresh tomato served with rich, savory moromi miso dipping sauces.</p>
                     </div>
                     <a href="#menu" class="btn-primary card-btn" data-i18n="home.featured.btn">Check Menu</a>
                 </div>
 
-                <!-- Card 3 -->
-                <div class="menu-card card-right" data-index="2">
+                <!-- Appetizer 3 -->
+                <div class="menu-card card-hidden-right" data-index="2">
                     <div class="menu-card-inner">
-                        <img src="assets/images/karekare.webp" alt="Kare Kare" class="card-img">
-                        <h5 class="card-title" data-i18n="home.featured.dish3.name">KARE-KARE</h5>
-                        <p class="card-desc" data-i18n="home.featured.dish3.desc">A classic Filipino stew featuring our
-                            savory, thick peanut sauce.</p>
+                        <div class="card-meta">
+                            <span class="card-label" data-i18n="home.featured.app3.label">Charcoal Grilled</span>
+                            <span class="card-price" data-i18n="home.featured.app3.price">¥1,500</span>
+                        </div>
+                        <div class="card-img-wrap">
+                            <img src="assets/images/appetizer3.jpg" alt="Negima" class="card-img" loading="lazy">
+                        </div>
+                        <h5 class="card-title" data-i18n="home.featured.app3.name">NEGIMA</h5>
+                        <p class="card-desc" data-i18n="home.featured.app3.desc">Juicy grilled skewers alternating tender meat and sweet charred scallions, glazed and cracked with black pepper.</p>
+                    </div>
+                    <a href="#menu" class="btn-primary card-btn" data-i18n="home.featured.btn">Check Menu</a>
+                </div>
+
+                <!-- Appetizer 4 -->
+                <div class="menu-card card-hidden" data-index="3">
+                    <div class="menu-card-inner">
+                        <div class="card-meta">
+                            <span class="card-label" data-i18n="home.featured.app4.label">Grilled Seafood</span>
+                            <span class="card-price" data-i18n="home.featured.app4.price">¥1,500</span>
+                        </div>
+                        <div class="card-img-wrap">
+                            <img src="assets/images/appetizer4.jpg" alt="Ikayaki" class="card-img" loading="lazy">
+                        </div>
+                        <h5 class="card-title" data-i18n="home.featured.app4.name">IKAYAKI</h5>
+                        <p class="card-desc" data-i18n="home.featured.app4.desc">Tender grilled squid rings and tentacles tossed in a smoky, sweet-savory soy glaze — perfect with cold drinks.</p>
+                    </div>
+                    <a href="#menu" class="btn-primary card-btn" data-i18n="home.featured.btn">Check Menu</a>
+                </div>
+
+                <!-- Appetizer 5 -->
+                <div class="menu-card card-hidden-left" data-index="4">
+                    <div class="menu-card-inner">
+                        <div class="card-meta">
+                            <span class="card-label" data-i18n="home.featured.app5.label">Sake Steamed</span>
+                            <span class="card-price" data-i18n="home.featured.app5.price">¥1,500</span>
+                        </div>
+                        <div class="card-img-wrap">
+                            <img src="assets/images/appetizer5.jpg" alt="Asari no Sakamushi" class="card-img" loading="lazy">
+                        </div>
+                        <h5 class="card-title" data-i18n="home.featured.app5.name">ASARI NO SAKAMUSHI</h5>
+                        <p class="card-desc" data-i18n="home.featured.app5.desc">Plump Manila clams gently steamed in aromatic Japanese sake and savory broth, topped with fresh scallions.</p>
+                    </div>
+                    <a href="#menu" class="btn-primary card-btn" data-i18n="home.featured.btn">Check Menu</a>
+                </div>
+
+                <!-- Appetizer 6 -->
+                <div class="menu-card card-left" data-index="5">
+                    <div class="menu-card-inner">
+                        <div class="card-meta">
+                            <span class="card-label" data-i18n="home.featured.app6.label">Assorted Skewers</span>
+                            <span class="card-price" data-i18n="home.featured.app6.price">¥1,500</span>
+                        </div>
+                        <div class="card-img-wrap">
+                            <img src="assets/images/appetizer6.jpg" alt="Kushiyaki" class="card-img" loading="lazy">
+                        </div>
+                        <h5 class="card-title" data-i18n="home.featured.app6.name">KUSHIYAKI</h5>
+                        <p class="card-desc" data-i18n="home.featured.app6.desc">Assorted savory skewers featuring smoky bacon-wrapped asparagus and tender grilled meat with scallions.</p>
                     </div>
                     <a href="#menu" class="btn-primary card-btn" data-i18n="home.featured.btn">Check Menu</a>
                 </div>
 
             </div>
 
+            <button type="button" class="carousel-nav-btn carousel-next" id="menu-carousel-next" aria-label="Next appetizer">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+
+            <div class="carousel-dots" id="menu-carousel-dots" aria-label="Featured appetizer slides">
+                <button type="button" class="carousel-dot active" data-slide="0" aria-label="Appetizer 1" aria-current="true"></button>
+                <button type="button" class="carousel-dot" data-slide="1" aria-label="Appetizer 2"></button>
+                <button type="button" class="carousel-dot" data-slide="2" aria-label="Appetizer 3"></button>
+                <button type="button" class="carousel-dot" data-slide="3" aria-label="Appetizer 4"></button>
+                <button type="button" class="carousel-dot" data-slide="4" aria-label="Appetizer 5"></button>
+                <button type="button" class="carousel-dot" data-slide="5" aria-label="Appetizer 6"></button>
+            </div>
         </div>
     </div>
 </section>

@@ -96,13 +96,51 @@ const i18n = (() => {
         'home.promo.sunday.detail1': { en: '(Sing all you can in 1 group of 4 people and up)', ja: '(4名様以上のグループで歌い放題)' },
         'home.promo.sunday.detail2': { en: '* Drinks price depends on your choice', ja: '※ ドリンク代はご注文内容により異なります' },
 
-        // Featured Dishes
-        'home.featured.dish1.name': { en: 'BICOL EXPRESS', ja: 'ビコールエクスプレス' },
-        'home.featured.dish1.desc': { en: 'Fiery, creamy, and absolutely addictive — tender pork cooked in rich coconut milk with generous amounts of chilies and shrimp paste.', ja: '濃厚なココナッツミルクとたっぷりの唐辛子、エビのペーストで豚肉を煮込んだ、辛くてクリーミーで絶対にクセになる一品。' },
-        'home.featured.dish2.name': { en: 'YAKISOBA', ja: '焼きそば' },
-        'home.featured.dish2.desc': { en: 'Classic Japanese street food — springy stir-fried noodles tossed with tender pork, fresh cabbage, and vegetables.', ja: '定番の日本のストリートフード — 弾力のある炒め麺に、柔らかい豚肉、新鮮なキャベツと野菜を絡めました。' },
-        'home.featured.dish3.name': { en: 'KARE-KARE', ja: 'カレカレ' },
-        'home.featured.dish3.desc': { en: 'A rich, golden peanut stew slow-cooked with tender meat and fresh vegetables — best paired with a touch of bagoong for that perfect savory kick.', ja: '柔らかいお肉と新鮮な野菜をじっくり煮込んだ、コクのある黄金色のピーナッツシチュー。旨味たっぷりのバゴーン（エビペースト）を添えて。' },
+        // Featured Appetizers
+        'home.featured.title.jp': { en: 'おすすめ前菜', ja: 'おすすめ前菜' },
+        'home.featured.title': { en: 'Featured Appetizers', ja: 'おすすめおつまみ' },
+        'home.featured.app1.label': { en: 'Seafood', ja: '海鮮' },
+        'home.featured.app1.price': { en: '¥1,500', ja: '1,500円' },
+        'home.featured.app1.name': { en: 'HOTATE BUTTER YAKI', ja: 'ホタテバター焼き' },
+        'home.featured.app1.desc': {
+            en: 'Tender scallops seared in rich, savory butter and soy glaze, served in the shell with fresh vegetables.',
+            ja: 'プリプリのホタテを香ばしいバター醤油でじっくり焼き上げた、貝殻盛りの贅沢な一品。'
+        },
+        'home.featured.app2.label': { en: 'Fresh & Light', ja: 'さっぱり前菜' },
+        'home.featured.app2.price': { en: '¥1,000', ja: '1,000円' },
+        'home.featured.app2.name': { en: 'MOROKYU', ja: 'もろきゅう' },
+        'home.featured.app2.desc': {
+            en: 'Crisp chilled Japanese cucumbers and fresh tomato served with rich, savory moromi miso dipping sauces.',
+            ja: 'みずみずしいきゅうりと新鮮なトマトに、旨味たっぷりのもろみ味噌を添えた爽やかな定番おつまみ。'
+        },
+        'home.featured.app3.label': { en: 'Charcoal Grilled', ja: '焼き鳥・串' },
+        'home.featured.app3.price': { en: '¥1,500', ja: '1,500円' },
+        'home.featured.app3.name': { en: 'NEGIMA', ja: 'ネギマ' },
+        'home.featured.app3.desc': {
+            en: 'Juicy grilled skewers alternating tender meat and sweet charred scallions, glazed and cracked with black pepper.',
+            ja: 'ジューシーなお肉と甘みのある焼きネギを交互に刺し、黒胡椒と特製ダレで香ばしく仕上げた串焼き。'
+        },
+        'home.featured.app4.label': { en: 'Grilled Seafood', ja: '海鮮焼き' },
+        'home.featured.app4.price': { en: '¥1,500', ja: '1,500円' },
+        'home.featured.app4.name': { en: 'IKAYAKI', ja: 'イカ焼き' },
+        'home.featured.app4.desc': {
+            en: 'Tender grilled squid rings and tentacles tossed in a smoky, sweet-savory soy glaze — perfect with cold drinks.',
+            ja: '香ばしい甘辛醤油ダレを絡めてふっくら焼き上げたイカ焼き。お酒との相性も抜群です。'
+        },
+        'home.featured.app5.label': { en: 'Sake Steamed', ja: '酒蒸し' },
+        'home.featured.app5.price': { en: '¥1,500', ja: '1,500円' },
+        'home.featured.app5.name': { en: 'ASARI NO SAKAMUSHI', ja: 'あさりの酒蒸し' },
+        'home.featured.app5.desc': {
+            en: 'Plump Manila clams gently steamed in aromatic Japanese sake and savory broth, topped with fresh scallions.',
+            ja: '旨味たっぷりのあさりを香り豊かな日本酒でふっくら蒸し上げ、刻みネギを添えた心温まる一品。'
+        },
+        'home.featured.app6.label': { en: 'Assorted Skewers', ja: '盛り合わせ串' },
+        'home.featured.app6.price': { en: '¥1,500', ja: '1,500円' },
+        'home.featured.app6.name': { en: 'KUSHIYAKI', ja: '串焼き' },
+        'home.featured.app6.desc': {
+            en: 'Assorted savory skewers featuring smoky bacon-wrapped asparagus and tender grilled meat with scallions.',
+            ja: '香ばしいアスパラベーコン巻きとジューシーな肉ネギ串を楽しめる、お酒が進む串焼き盛り合わせ。'
+        },
         'home.featured.btn': { en: 'Check Menu', ja: 'メニューを見る' },
 
         // Featured Drinks

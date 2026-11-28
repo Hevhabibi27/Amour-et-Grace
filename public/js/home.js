@@ -6,10 +6,24 @@ window.initHomeCarousel = function () {
     const carousel = document.getElementById('menu-carousel');
     if (!carousel) return;
 
+    // Prevent duplicate listeners if initHomeCarousel is called again on the same DOM
+    if (carousel.dataset.initialized === 'true') {
+        if (typeof window.resumeHomeCarousel === 'function') {
+            window.resumeHomeCarousel();
+        }
+        return;
+    }
+    carousel.dataset.initialized = 'true';
+
     const cards = carousel.querySelectorAll('.menu-card');
     if (cards.length === 0) return;
 
-    let currentCenter = 1;
+    const prevBtn = document.getElementById('menu-carousel-prev');
+    const nextBtn = document.getElementById('menu-carousel-next');
+    const dotsContainer = document.getElementById('menu-carousel-dots');
+    const dots = dotsContainer ? dotsContainer.querySelectorAll('.carousel-dot') : [];
+
+    let currentCenter = 0;
     let intervalId = null;
 
     function updatePositions() {
@@ -17,18 +31,58 @@ window.initHomeCarousel = function () {
         const leftIdx = (currentCenter - 1 + total) % total;
         const centerIdx = currentCenter;
         const rightIdx = (currentCenter + 1) % total;
+        const farLeftIdx = total > 3 ? (currentCenter - 2 + total) % total : -1;
+        const farRightIdx = total > 3 ? (currentCenter + 2) % total : -1;
 
-        cards.forEach(card => {
-            card.classList.remove('card-left', 'card-center', 'card-right');
+        cards.forEach((card, idx) => {
+            card.classList.remove(
+                'card-left',
+                'card-center',
+                'card-right',
+                'card-hidden-left',
+                'card-hidden-right',
+                'card-hidden'
+            );
+
+            if (idx === centerIdx) {
+                card.classList.add('card-center');
+            } else if (idx === leftIdx) {
+                card.classList.add('card-left');
+            } else if (idx === rightIdx) {
+                card.classList.add('card-right');
+            } else if (idx === farLeftIdx) {
+                card.classList.add('card-hidden-left');
+            } else if (idx === farRightIdx) {
+                card.classList.add('card-hidden-right');
+            } else {
+                card.classList.add('card-hidden');
+            }
         });
 
-        cards[leftIdx].classList.add('card-left');
-        cards[centerIdx].classList.add('card-center');
-        cards[rightIdx].classList.add('card-right');
+        dots.forEach((dot, idx) => {
+            const isActive = idx === centerIdx;
+            dot.classList.toggle('active', isActive);
+            if (isActive) {
+                dot.setAttribute('aria-current', 'true');
+            } else {
+                dot.removeAttribute('aria-current');
+            }
+        });
+    }
+
+    function prevSlide() {
+        currentCenter = (currentCenter - 1 + cards.length) % cards.length;
+        updatePositions();
     }
 
     function nextSlide() {
         currentCenter = (currentCenter + 1) % cards.length;
+        updatePositions();
+    }
+
+    function goToSlide(index) {
+        if (index < 0 || index >= cards.length) return;
+        currentCenter = index;
         updatePositions();
     }
 
@@ -44,6 +98,11 @@ window.initHomeCarousel = function () {
         }
     }
 
+    function restartAutoPlay() {
+        stopAutoPlay();
+        startAutoPlay();
+    }
+
     function onMouseEnter() { stopAutoPlay(); }
     function onMouseLeave() { startAutoPlay(); }
 
@@ -52,16 +111,62 @@ window.initHomeCarousel = function () {
         if (!clickedCard) return;
 
         if (clickedCard.classList.contains('card-left')) {
-            currentCenter = (currentCenter - 1 + cards.length) % cards.length;
-            updatePositions();
-            stopAutoPlay();
-            startAutoPlay();
+            e.preventDefault();
+            prevSlide();
+            restartAutoPlay();
         } else if (clickedCard.classList.contains('card-right')) {
+            e.preventDefault();
             nextSlide();
-            stopAutoPlay();
-            startAutoPlay();
+            restartAutoPlay();
         }
     }
+
+    // Touch swipe support for mobile
+    let touchStartX = 0;
+    carousel.addEventListener('touchstart', (e) => {
+        if (e.touches && e.touches.length > 0) {
+            touchStartX = e.touches[0].clientX;
+            stopAutoPlay();
+        }
+    }, { passive: true });
+
+    carousel.addEventListener('touchend', (e) => {
+        if (e.changedTouches && e.changedTouches.length > 0) {
+            const deltaX = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(deltaX) > 40) {
+                if (deltaX < 0) {
+                    nextSlide();
+                } else {
+                    prevSlide();
+                }
+            }
+            startAutoPlay();
+        }
+    }, { passive: true });
+
+    if (prevBtn) {
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            restartAutoPlay();
+        });
+    }
+
+    if (nextBtn) {
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            restartAutoPlay();
+        });
+    }
+
+    dots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+            const slideIdx = parseInt(dot.getAttribute('data-slide'), 10);
+            if (!isNaN(slideIdx)) {
+                goToSlide(slideIdx);
+                restartAutoPlay();
+            }
+        });
+    });
 
     carousel.addEventListener('mouseenter', onMouseEnter);
     carousel.addEventListener('mouseleave', onMouseLeave);

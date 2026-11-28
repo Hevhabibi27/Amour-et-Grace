@@ -282,13 +282,13 @@
     position: relative;
     width: 100%;
     max-width: var(--carousel-max);
-    height: 440px;
-    margin: 10px auto 30px auto;
+    height: 490px;
+    margin: 15px auto 25px auto;
     overflow: visible;
 }
 
 .menu-card {
-    width: 280px;
+    width: 295px;
     position: absolute;
     top: 50%;
     left: 50%;
@@ -300,21 +300,113 @@
 }
 
 .card-left {
-    transform: translate(calc(-50% - 320px), -50%) scale(0.88);
+    transform: translate(calc(-50% - 335px), -50%) scale(0.86);
     z-index: 1;
-    opacity: 1;
+    opacity: 0.92;
+    cursor: pointer;
 }
 
 .card-center {
-    transform: translate(-50%, -52%) scale(1.08);
+    transform: translate(-50%, -52%) scale(1.06);
     z-index: 3;
     opacity: 1;
 }
 
 .card-right {
-    transform: translate(calc(-50% + 320px), -50%) scale(0.88);
+    transform: translate(calc(-50% + 335px), -50%) scale(0.86);
     z-index: 1;
-    opacity: 1;
+    opacity: 0.92;
+    cursor: pointer;
+}
+
+.card-hidden-left {
+    transform: translate(calc(-50% - 540px), -50%) scale(0.72);
+    z-index: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card-hidden-right {
+    transform: translate(calc(-50% + 540px), -50%) scale(0.72);
+    z-index: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.card-hidden {
+    transform: translate(-50%, -50%) scale(0.68);
+    z-index: 0;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.carousel-nav-btn {
+    position: absolute;
+    top: 47%;
+    transform: translateY(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(201, 0, 34, 0.35);
+    background: rgba(28, 28, 28, 0.92);
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    z-index: 5;
+    box-shadow: var(--shadow-sm);
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
+}
+
+.carousel-nav-btn svg {
+    width: 20px;
+    height: 20px;
+}
+
+.carousel-nav-btn:hover {
+    background-color: var(--accent-red);
+    border-color: var(--accent-red);
+    transform: translateY(-50%) scale(1.08);
+}
+
+.carousel-prev {
+    left: 12px;
+}
+
+.carousel-next {
+    right: 12px;
+}
+
+.carousel-dots {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    position: relative;
+    z-index: 4;
+}
+
+.carousel-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 999px;
+    border: none;
+    padding: 0;
+    background: rgba(28, 28, 28, 0.25);
+    cursor: pointer;
+    transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.carousel-dot:hover {
+    background: rgba(201, 0, 34, 0.55);
+}
+
+.carousel-dot.active {
+    width: 28px;
+    background: var(--accent-red);
 }
 
 /* ── Featured Drinks Section ── */
@@ -621,45 +713,100 @@
 
 .card-center .menu-card-inner {
     box-shadow: var(--shadow-xl);
+    border-color: rgba(212, 175, 55, 0.4);
 }
 
 .menu-card-inner {
     background-color: var(--card-bg);
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: var(--radius-md);
-    padding: 30px 20px 50px;
+    padding: 18px 18px 46px;
     text-align: center;
     box-shadow: var(--shadow-lg);
-    min-height: 370px;
+    min-height: 410px;
     height: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: flex-start;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-meta {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.card-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: rgba(201, 0, 34, 0.2);
+    border: 1px solid rgba(201, 0, 34, 0.55);
+    color: #ffd5dc;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.card-price {
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--accent-gold);
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+.card-img-wrap {
+    width: 100%;
+    height: 185px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    background: #0d0d0d;
+    border: 1px solid rgba(212, 175, 55, 0.22);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
 }
 
 .card-img {
-    max-width: 180px;
-    max-height: 180px;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
     object-fit: contain;
-    filter: drop-shadow(0 10px 10px rgba(0, 0, 0, 0.5));
-    margin-top: 10px;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.card-center .card-img-wrap .card-img {
+    transform: scale(1.02);
 }
 
 .menu-card .card-title {
     color: var(--text-light);
-    font-size: 1.1rem;
+    font-size: 1.05rem;
     letter-spacing: 1px;
-    margin-top: 10px;
+    margin-top: 2px;
     font-family: 'Cinzel Decorative', 'serif';
-    margin-bottom: 5px;
+    margin-bottom: 6px;
+    line-height: 1.25;
 }
 
 .menu-card .card-desc {
-    color: rgba(255, 255, 255, 0.75);
-    font-size: 0.85rem;
-    line-height: 1.4;
-    margin: 5px 0 15px;
-    padding: 0 10px;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 0.82rem;
+    line-height: 1.45;
+    margin: 2px 0 12px;
+    padding: 0 4px;
 }
 
 .card-btn {
@@ -810,33 +957,51 @@
     }
 
     .menu-cards-row {
-        height: 360px;
+        height: 430px;
     }
 
     .menu-card {
-        width: 220px;
+        width: 240px;
     }
 
     .menu-card-inner {
-        height: 300px;
-        padding: 20px 15px 45px;
+        min-height: 360px;
+        height: auto;
+        padding: 15px 14px 42px;
     }
 
-    .card-img {
-        max-width: 130px;
-        max-height: 130px;
+    .card-img-wrap {
+        height: 150px;
+        margin-bottom: 10px;
+    }
+
+    .card-label {
+        font-size: 0.6rem;
+        padding: 3px 8px;
+    }
+
+    .card-price {
+        font-size: 0.78rem;
     }
 
     .card-left {
-        transform: translate(calc(-50% - 240px), -50%) scale(0.85);
+        transform: translate(calc(-50% - 255px), -50%) scale(0.84);
     }
 
     .card-center {
-        transform: translate(-50%, -55%) scale(1.05);
+        transform: translate(-50%, -54%) scale(1.04);
     }
 
     .card-right {
-        transform: translate(calc(-50% + 240px), -50%) scale(0.85);
+        transform: translate(calc(-50% + 255px), -50%) scale(0.84);
+    }
+
+    .card-hidden-left {
+        transform: translate(calc(-50% - 420px), -50%) scale(0.7);
+    }
+
+    .card-hidden-right {
+        transform: translate(calc(-50% + 420px), -50%) scale(0.7);
     }
 }
 
@@ -1037,53 +1202,88 @@
     }
 
     .menu-cards-row {
-        margin-top: 20px;
-        height: 300px;
+        margin-top: 15px;
+        height: 360px;
     }
 
     .menu-card {
-        width: 160px;
+        width: 195px;
     }
 
     .menu-card-inner {
-        min-height: 200px;
+        min-height: 295px;
         height: auto;
-        padding: 15px 10px 35px;
+        padding: 12px 10px 36px;
     }
 
-    .card-img {
-        max-width: 100px;
-        max-height: 100px;
+    .card-meta {
+        margin-bottom: 8px;
+    }
+
+    .card-label {
+        font-size: 0.52rem;
+        padding: 2px 6px;
+        letter-spacing: 0.4px;
+    }
+
+    .card-price {
+        font-size: 0.68rem;
+    }
+
+    .card-img-wrap {
+        height: 118px;
+        margin-bottom: 8px;
     }
 
     .menu-card .card-title {
-        font-size: 0.8rem;
+        font-size: 0.78rem;
     }
 
     .menu-card .card-desc {
-        font-size: 0.45rem;
-        line-height: 1.2;
-        margin-bottom: 5px;
+        font-size: 0.62rem;
+        line-height: 1.3;
+        margin-bottom: 6px;
     }
 
     .card-btn {
-        height: 35px;
-        font-size: 0.75rem;
+        height: 34px;
+        font-size: 0.72rem;
         bottom: -17px;
         left: 10px;
         right: 10px;
     }
 
+    .carousel-nav-btn {
+        width: 34px;
+        height: 34px;
+    }
+
+    .carousel-prev {
+        left: 4px;
+    }
+
+    .carousel-next {
+        right: 4px;
+    }
+
     .card-left {
-        transform: translate(calc(-50% - 175px), -50%) scale(0.85);
+        transform: translate(calc(-50% - 190px), -50%) scale(0.82);
     }
 
     .card-center {
-        transform: translate(-50%, -55%) scale(1.05);
+        transform: translate(-50%, -53%) scale(1.04);
     }
 
     .card-right {
-        transform: translate(calc(-50% + 175px), -50%) scale(0.85);
+        transform: translate(calc(-50% + 190px), -50%) scale(0.82);
+    }
+
+    .card-hidden-left {
+        transform: translate(calc(-50% - 320px), -50%) scale(0.68);
+    }
+
+    .card-hidden-right {
+        transform: translate(calc(-50% + 320px), -50%) scale(0.68);
     }
 
     /* ── Mobile Gallery Editorial Layout ── */
@@ -1271,33 +1471,47 @@
     }
 
     .menu-cards-row {
-        margin-top: -10px;
-        height: 230px;
+        margin-top: 5px;
+        height: 325px;
     }
 
     .menu-card {
-        width: 120px;
+        width: 175px;
     }
 
     .menu-card-inner {
-        min-height: 150px;
+        min-height: 265px;
         height: auto;
-        padding: 10px 8px 30px;
+        padding: 10px 9px 32px;
         border-radius: var(--radius-sm);
     }
 
-    .card-img {
-        max-width: 75px;
-        max-height: 75px;
+    .card-meta {
+        margin-bottom: 6px;
+        gap: 4px;
+    }
+
+    .card-label {
+        font-size: 0.48rem;
+        padding: 2px 5px;
+    }
+
+    .card-price {
+        font-size: 0.64rem;
+    }
+
+    .card-img-wrap {
+        height: 105px;
+        margin-bottom: 7px;
     }
 
     .menu-card .card-title {
-        font-size: 0.65rem;
+        font-size: 0.72rem;
     }
 
     .menu-card .card-desc {
-        font-size: 0.45rem;
-        line-height: 1.2;
+        font-size: 0.56rem;
+        line-height: 1.28;
         margin-bottom: 5px;
     }
 
@@ -1305,22 +1519,40 @@
         height: 30px;
         font-size: 0.65rem;
         bottom: -15px;
-        left: -5px;
-        right: -5px;
+        left: 8px;
+        right: 8px;
         border-radius: 15px;
         white-space: nowrap;
     }
 
+    .carousel-nav-btn {
+        width: 30px;
+        height: 30px;
+    }
+
+    .carousel-nav-btn svg {
+        width: 16px;
+        height: 16px;
+    }
+
     .card-left {
-        transform: translate(calc(-50% - 130px), -50%) scale(0.85);
+        transform: translate(calc(-50% - 155px), -50%) scale(0.8);
     }
 
     .card-center {
-        transform: translate(-50%, -55%) scale(1.05);
+        transform: translate(-50%, -53%) scale(1.02);
     }
 
     .card-right {
-        transform: translate(calc(-50% + 130px), -50%) scale(0.85);
+        transform: translate(calc(-50% + 155px), -50%) scale(0.8);
+    }
+
+    .card-hidden-left {
+        transform: translate(calc(-50% - 260px), -50%) scale(0.66);
+    }
+
+    .card-hidden-right {
+        transform: translate(calc(-50% + 260px), -50%) scale(0.66);
     }
 
     .japanese-title {
