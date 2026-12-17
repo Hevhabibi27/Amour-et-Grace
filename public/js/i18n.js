@@ -102,6 +102,27 @@ const i18n = (() => {
         },
         'home.promo.birthday.cta': { en: '🎂 Come and Celebrate with Us 🥂', ja: '🎂 一緒にお祝いしましょう 🥂' },
 
+        // Promotions - VIP Membership Cards
+        'home.promo.vip.badge': { en: 'LIMITED EDITION • VIP MEMBERSHIP', ja: '数量限定 • VIPメンバーシップ' },
+        'home.promo.vip.eyebrow': { en: 'Lounge Amour et Gràce', ja: 'ラウンジ アムール エ グラース' },
+        'home.promo.vip.title': { en: 'VIP MEMBER CLUB', ja: 'VIPメンバークラブ' },
+        'home.promo.vip.tag': { en: '会員限定', ja: '会員限定' },
+        'home.promo.vip.desc': {
+            en: 'VIP CARDS ARE AVAILABLE ONLY DURING EVENT FOR LIMITED PEOPLE 💞first come first serve ☝️visit the shop for more information',
+            ja: 'VIPカードはイベント期間中、人数限定での販売となります 💞 先着順です ☝️ 詳しくは店舗までご来店・お問い合わせください'
+        },
+        'home.promo.vip.karaoke.title': { en: 'Karaoke VIP Club', ja: 'カラオケVIPクラブ' },
+        'home.promo.vip.karaoke.duration': { en: '/ 1 Month (歌い放題)', ja: '/ 1ヶ月 (歌い放題)' },
+        'home.promo.vip.karaoke.note': { en: 'Renewable by month-end', ja: '月末までに更新可能です' },
+        'home.promo.vip.drink.title': { en: 'All You Can Drink VIP', ja: '飲み放題VIPカード' },
+        'home.promo.vip.drink.duration': { en: '/ 1 Month (1h/visit)', ja: '/ 1ヶ月 (1回につき1時間)' },
+        'home.promo.vip.drink.note': { en: 'Valid 1 month • Month-end renewal', ja: '有効期間1ヶ月・月末までに限り更新可能' },
+        'home.promo.vip.cta': { en: 'Visit & Inquire', ja: '来店・お問い合わせ' },
+        'home.promo.vip.viewKaraoke': { en: 'Karaoke VIP 🔍', ja: 'カラオケVIP 🔍' },
+        'home.promo.vip.viewDrink': { en: 'Drink VIP 🔍', ja: '飲み放題VIP 🔍' },
+        'home.promo.vip.posterKaraoke': { en: '🔍 Karaoke VIP', ja: '🔍 カラオケVIP' },
+        'home.promo.vip.posterDrink': { en: '🔍 Drink VIP', ja: '🔍 飲み放題VIP' },
+
         'home.promo.drink.title': { en: '1 HOUR DRINK ALL\nYOU CAN', ja: '1時間\n飲み放題' },
         'home.promo.sing.title': { en: 'SING ALL YOU CAN', ja: '歌い放題' },
         'home.promo.sing.request': { en: 'REQUEST = ¥1000', ja: 'リクエスト = ¥1000' },
