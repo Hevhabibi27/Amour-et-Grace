@@ -80,6 +80,28 @@ const i18n = (() => {
         'home.promo.pricelist.nomination': { en: '✨ Nomination Fee: ¥1,100 (Tax Incl.)', ja: '✨ 指名料: ¥1,100 (税込)' },
         'home.promo.pricelist.reserve': { en: 'Book A Table', ja: 'テーブルを予約する' },
         'home.promo.pricelist.viewPoster': { en: 'View Poster 🔍', ja: 'ポスターを拡大 🔍' },
+        // Promotions - Birthday Video Banner
+        'home.promo.birthday.badge': { en: 'You Are Invited!', ja: 'ご招待' },
+        'home.promo.birthday.eyebrow': { en: 'Save The Date', ja: '特別な一日' },
+        'home.promo.birthday.date': { en: 'DECEMBER 19, 2026', ja: '2026年12月19日 (令和8年)' },
+        'home.promo.birthday.title': { en: 'HAPPY BIRTHDAY YUKI', ja: 'HAPPY BIRTHDAY YUKI' },
+        'home.promo.birthday.desc': {
+            en: 'お誕生日おめでとうございます YUKIさん<br>Cheers to more blessings in your life 🥳',
+            ja: 'お誕生日おめでとうございます YUKIさん<br>素敵な一年になりますように 🥳'
+        },
+        'home.promo.birthday.sched1.label': { en: '📅 Saturday', ja: '📅 土曜日' },
+        'home.promo.birthday.sched1.date': { en: 'Dec 19 (令和8年)', ja: '12月19日 (令和8年)' },
+        'home.promo.birthday.sched2.label': { en: '🥂 Honoree', ja: '🥂 主役' },
+        'home.promo.birthday.sched2.date': { en: 'YUKI (ユキ)', ja: 'YUKI (ユキ)' },
+        'home.promo.birthday.sched3.label': { en: '🎤 Party Night', ja: '🎤 パーティー' },
+        'home.promo.birthday.sched3.date': { en: '19:00〜', ja: '19:00〜' },
+        'home.promo.birthday.activities': { en: 'Toast, Dance, Sing, Eat & Drink', ja: '乾杯・ダンス・歌・お食事＆ドリンク' },
+        'home.promo.birthday.note': {
+            en: '<span>🍷</span> Celebrate YUKI\'s special night with champagne, music, and warm company <span>💖</span>',
+            ja: '<span>🍷</span> シャンパンと音楽、温かい仲間と一緒にYUKIさんのお祝いを楽しみましょう <span>💖</span>'
+        },
+        'home.promo.birthday.cta': { en: '🎂 Come and Celebrate with Us 🥂', ja: '🎂 一緒にお祝いしましょう 🥂' },
+
         'home.promo.drink.title': { en: '1 HOUR DRINK ALL\nYOU CAN', ja: '1時間\n飲み放題' },
         'home.promo.sing.title': { en: 'SING ALL YOU CAN', ja: '歌い放題' },
         'home.promo.sing.request': { en: 'REQUEST = ¥1000', ja: 'リクエスト = ¥1000' },
@@ -539,27 +561,37 @@ const i18n = (() => {
         'events.story.and': { en: 'And', ja: 'そして' },
         'events.story.djnights': { en: 'Dj Nights.', ja: 'DJナイト。' },
 
-        // Timeline
-        'events.featured.badge': { en: 'SPECIAL SEASONAL EVENT • 期間限定イベント', ja: '特別季節イベント • 期間限定イベント' },
+        // Featured Seasonal Event & Timeline (Christmas Party)
+        'events.featured.badge': { en: 'SPECIAL CHRISTMAS EVENT • クリスマスイベント', ja: '特別クリスマスイベント • 期間限定イベント' },
         'events.featured.eyebrow': { en: 'Lounge Amour et Gràce', ja: 'ラウンジ アムール エ グラース' },
-        'events.featured.sub': { en: 'October fest', ja: 'オクトーバーフェスト' },
-        'events.featured.title': { en: '”HALLOWEEN PROMO”', ja: '「ハロウィンプロモ」' },
-        'events.timeline.halloween.sub': { en: 'OCTOBER FEST', ja: 'オクトーバーフェスト' },
-        'events.timeline.halloween.title': { en: '”HALLOWEEN PROMO”', ja: '「ハロウィンプロモ」' },
-        'events.featured.days': { en: 'Every FRIDAY, SATURDAY, SUNDAY', ja: '10月の毎週 金曜日・土曜日・日曜日' },
-        'events.featured.hours': { en: '(7:00 pm to 11:00 pm) only', ja: '（19:00〜23:00のみ）' },
+        'events.featured.sub': { en: 'We are happy to share this special moment with you', ja: '特別なひとときを皆様とともに' },
+        'events.featured.title': { en: 'CHRISTMAS PARTY', ja: 'クリスマスパーティー' },
+        'events.featured.days': { en: 'Saturday, December 19, 2026', ja: '2026年12月19日（土）' },
+        'events.featured.hours': { en: '19:00 START (2026年12月19日(土))', ja: '19:00 START' },
         'events.featured.drink': { en: 'Drink All You Can', ja: '飲み放題' },
         'events.featured.sing': { en: 'Sing All You Can', ja: '歌い放題' },
-        'events.featured.duration': { en: '/ 1 HOUR each', ja: '1名様 1時間' },
-        'events.featured.tax': { en: '📌 Tax Included 🍂', ja: '📌 税込 🍂' },
-        'events.featured.invite': { en: '💞 PLEASE COME AND ENJOY WITH US ✨', ja: '💞 宜しくお願いします・ぜひお楽しみください ✨' },
+        'events.featured.snacks': { en: 'Free Light Snacks', ja: '軽食無料' },
+        'events.featured.nomination': { en: 'Nomination Fee Included', ja: '指名料込' },
+        'events.featured.duration': { en: '1 SET / 1 HOUR', ja: '1セット / 1時間' },
+        'events.featured.tax': { en: '📌 Tax Included (税込)', ja: '📌 税込' },
+        'events.featured.message': {
+            en: 'We are hosting a Christmas Party! 🎄 We have prepared lots of fun activities including games, prizes, and a gift exchange. If you would like to join, please bring one gift worth ¥5,000 or more. 🎁 We look forward to spending this special moment with everyone. Thank you! 🙇',
+            ja: 'クリスマスパーティーを開催します！🎄 ゲームやプレゼント、プレゼント交換など、楽しい企画をたくさん用意しています。参加をご希望の方は、5,000円以上のプレゼントを1つご持参ください。🎁 皆さんと一緒に、この特別なひとときを過ごせることを楽しみにしています。よろしくおねがいします🙇'
+        },
+        'events.featured.giftNote': {
+            en: '🎁 Gift Exchange: Please bring 1 gift worth ¥5,000 or more!',
+            ja: '🎁 プレゼント交換：5,000円以上のプレゼントを1つご持参ください！'
+        },
         'events.featured.reserve': { en: 'Reserve Your Table', ja: 'テーブルを予約する' },
         'events.featured.zoom': { en: 'View Poster 🔍', ja: 'ポスターを拡大 🔍' },
-        'events.timeline.halloween.month': { en: 'OCT', ja: '10月' },
-        'events.timeline.halloween.days': { en: 'FRI-SUN', ja: '金土日' },
-        'events.timeline.halloween.desc': {
-            en: 'Every FRIDAY, SATURDAY, SUNDAY (7:00 pm to 11:00 pm) only : 🍻drink and 🎤sing all you can for 1 HOUR (3,300¥📌tax included) each 🍂 💞PLEASE COME AND ENJOY WITH US ✨',
-            ja: '10月の毎週 金曜日・土曜日・日曜日（19:00〜23:00のみ）限定: 🍻 飲み放題 ＆ 🎤 歌い放題 1名様 1時間（3,300円 税込）🍂 💞 宜しくお願いします・ぜひお楽しみください ✨'
+        'events.featured.posterBadge': { en: '🔍 Christmas Party', ja: '🔍 クリスマスパーティー' },
+        'events.timeline.christmas.month': { en: 'DEC', ja: '12月' },
+        'events.timeline.christmas.day': { en: '19', ja: '19日' },
+        'events.timeline.christmas.sub': { en: '19:00 START • ¥5,500', ja: '19:00 START • ¥5,500 (税込)' },
+        'events.timeline.christmas.title': { en: 'CHRISTMAS PARTY', ja: 'クリスマスパーティー' },
+        'events.timeline.christmas.desc': {
+            en: 'Games, prizes, and a gift exchange! Please bring 1 gift worth ¥5,000 or more. 🎁 1 SET / 1 HOUR ¥5,500 (Tax Incl.) — Drink & Sing All You Can, Free Light Snacks, Nomination Included.',
+            ja: 'クリスマスパーティーを開催します！🎄 ゲームやプレゼント交換など楽しい企画をご用意しています。5,000円以上のプレゼントを1つご持参ください。🎁 1時間 ¥5,500（税込・飲み放題・歌い放題・軽食無料・指名料込）'
         },
         'events.upcoming.title': { en: 'Upcoming Events', ja: '今後のイベント' },
         'events.upcoming.desc': {

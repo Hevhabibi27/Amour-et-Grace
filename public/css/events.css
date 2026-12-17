@@ -450,6 +450,115 @@
     }
 }
 
+/* ══════════════════════════════════════════════════════════════════════════
+   ── Christmas Party Theme Overrides ──
+   ══════════════════════════════════════════════════════════════════════════ */
+.christmas-event-section .halloween-event-glow {
+    background: radial-gradient(circle, rgba(209, 18, 50, 0.18) 0%, rgba(212, 175, 55, 0.1) 50%, transparent 70%);
+}
+
+.christmas-event-section .halloween-event-card {
+    background: linear-gradient(135deg, rgba(26, 4, 8, 0.96) 0%, rgba(42, 8, 14, 0.94) 50%, rgba(16, 4, 8, 0.97) 100%);
+    border-color: rgba(212, 175, 55, 0.4);
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.82), 0 0 45px rgba(209, 18, 50, 0.2);
+}
+
+.christmas-event-section .halloween-event-card:hover {
+    border-color: rgba(212, 175, 55, 0.75);
+    box-shadow: 0 35px 75px rgba(0, 0, 0, 0.9), 0 0 55px rgba(209, 18, 50, 0.3);
+}
+
+.christmas-event-section .halloween-event-badge {
+    background: linear-gradient(90deg, rgba(209, 18, 50, 0.55) 0%, rgba(180, 130, 30, 0.45) 100%);
+    border-color: rgba(212, 175, 55, 0.65);
+    color: #ffe28a;
+    box-shadow: 0 0 15px rgba(212, 175, 55, 0.25);
+}
+
+.christmas-event-section .halloween-event-eyebrow,
+.christmas-event-section .halloween-event-title .title-sub {
+    color: #f3cf7a;
+}
+
+.christmas-event-section .halloween-event-title .title-main {
+    text-shadow: 0 4px 20px rgba(209, 18, 50, 0.5), 0 2px 6px rgba(0, 0, 0, 0.85);
+}
+
+.christmas-event-section .halloween-event-schedule {
+    border-color: rgba(212, 175, 55, 0.35);
+}
+
+.christmas-event-section .halloween-event-schedule .sched-icon {
+    stroke: #f3cf7a;
+}
+
+.christmas-event-section .halloween-event-schedule .sched-time {
+    color: #ffe6b3;
+}
+
+.christmas-event-section .event-price {
+    background: linear-gradient(135deg, #ffe28a 0%, #f3c14b 50%, #ff5c72 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 2px 12px rgba(212, 175, 55, 0.35));
+}
+
+.christmas-event-section .event-tax-badge {
+    background: rgba(212, 175, 55, 0.16);
+    border-color: rgba(212, 175, 55, 0.45);
+    color: #ffe28a;
+}
+
+.christmas-event-message {
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.96rem;
+    line-height: 1.7;
+    color: rgba(255, 245, 240, 0.92);
+    margin: 2px 0 0 0;
+}
+
+.christmas-gift-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 15px;
+    border-radius: 10px;
+    background: rgba(212, 175, 55, 0.14);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    color: #ffe8a3;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.christmas-event-section .btn-event-reserve {
+    background: linear-gradient(135deg, #d11232 0%, #9b0b22 100%);
+    box-shadow: 0 8px 24px rgba(209, 18, 50, 0.45);
+}
+
+.christmas-event-section .btn-event-reserve:hover {
+    box-shadow: 0 14px 32px rgba(209, 18, 50, 0.65);
+}
+
+.christmas-event-section .btn-event-zoom {
+    color: #ffe8a3;
+    border-color: rgba(212, 175, 55, 0.4);
+}
+
+.christmas-event-section .btn-event-zoom:hover {
+    background: rgba(212, 175, 55, 0.2);
+    border-color: rgba(212, 175, 55, 0.8);
+}
+
+.christmas-event-section .event-poster-wrapper {
+    border-color: rgba(212, 175, 55, 0.5);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.85), 0 0 35px rgba(209, 18, 50, 0.28);
+}
+
+.christmas-event-section .event-poster-wrapper:hover {
+    border-color: rgba(212, 175, 55, 0.95);
+    box-shadow: 0 30px 65px rgba(0, 0, 0, 0.95), 0 0 45px rgba(212, 175, 55, 0.45);
+}
+
 .events-occasion-section {
     position: relative;
     padding: 120px 0 60px 0;
